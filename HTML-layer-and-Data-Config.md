@@ -6,10 +6,9 @@ Cette option vous permet d'ajouter du contenu HTML au-dessus de chaque image.
 ## Data config
 Cette option vous permet également d'ajouter du contenu HTML et vous pouvez définir sa position dans la structure de votre diaporama.
 
-Dans les deux exemples suivants, nous avons un paragraphe placé après chaque image du diaporama
-[Exemple 1](http://jsfiddle.net/lionel/ZgEwP/) : _Dans cet exemple, le paragraphe est intégré en tant que description._
+[Exemple 1](http://jsfiddle.net/lionel/ZgEwP/) : _Chaque paragraphe est intégré en tant que description._
 
-[Exemple 2](http://jsfiddle.net/lionel/ZgEwP/3/) : _Dans cet exemple, le paragraphe est ajouté au-dessus de l'image._
+[Exemple 2](http://jsfiddle.net/lionel/ZgEwP/3/) : _Chaque paragraphe est ajouté au-dessus de l'image._
 
 ### Avec Contao
 
