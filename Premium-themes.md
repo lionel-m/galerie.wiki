@@ -1,6 +1,6 @@
 Add your theme in the folder "files/galleria/themes"
 
-**In the back office** :
+**In the back end** :
 
 * Select your premium theme under "Themes".
 * Check "Use minified JavaScript file".
