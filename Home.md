@@ -1,13 +1,13 @@
 Welcome to the galerie wiki !
 
-## Français :
+### Français :
 
 * [HTML layer et Data Config](https://github.com/lionel-m/galerie/wiki/HTML-layer-et-Data-Config)
 
-## English :
+### English :
 
 * [Premium themes](https://github.com/lionel-m/galerie/wiki/Premium-themes)
 
-## Deutsch :
+### Deutsch :
 
 * [Thèmes Premium](https://github.com/lionel-m/galerie/wiki/Th%C3%A8mes-Premium)
