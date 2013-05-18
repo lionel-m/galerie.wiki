@@ -1,7 +1,8 @@
 ## HTML layer
 Cette option vous permet d'ajouter du contenu HTML au-dessus de chaque image.
 
-Éditez ou créez une image et ajouter votre code HTML dans la zone de texte de l'option "_HTML Layer_".
+1. Éditez ou créez une image.
+2. Ajouter votre code HTML dans la zone de texte de l'option "_HTML Layer_".
 
 ## Data config
 Cette option vous permet également d'ajouter du contenu HTML et vous pouvez définir sa position dans la structure HTML de votre diaporama.
@@ -31,9 +32,10 @@ echo '<a href="'.$pictures['imageSRC'].'"><img src="'.$pictures['thumbnailSRC'].
 ```
 La position de la variable dans la structure HTML doit concorder avec votre instruction en JavaScript `$(img).next('p').html()`.
 
-**Étape 3** :  
-1 Éditez ou créez une image.
-2 Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code :
+**Étape 3** :
+
+1. Éditez ou créez une image.
+2. Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code :
 
 ```HTML
 <p>A beautiful <strong>landscape</strong></p>
