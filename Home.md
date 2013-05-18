@@ -1,3 +1,10 @@
 Welcome to the galerie wiki !
 
-[Pages](https://github.com/lionel-m/galerie/wiki/_pages)
+Français :
+[Pages](https://github.com/lionel-m/galerie/wiki/HTML-layer-et-Data-Config)
+
+English :
+[Pages](https://github.com/lionel-m/galerie/wiki/Premium-themes)
+
+Deutsch :
+[Pages](https://github.com/lionel-m/galerie/wiki/Th%C3%A8mes-Premium)
