@@ -32,8 +32,8 @@ echo '<a href="'.$pictures['imageSRC'].'"><img src="'.$pictures['thumbnailSRC'].
 La position de la variable dans la structure HTML doit concorder avec votre instruction en JavaScript `$(img).next('p').html()`.
 
 **Étape 3** :  
-* Éditez ou créez une image.
-* Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code :
+1 Éditez ou créez une image.
+2 Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code :
 
 ```HTML
 <p>A beautiful <strong>landscape</strong></p>
