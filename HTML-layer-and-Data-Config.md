@@ -1,10 +1,10 @@
 ## HTML layer
 Cette option vous permet d'ajouter du contenu HTML au-dessus de chaque image.
 
-Éditez ou créez une image et ajouter votre code HTML dans la zone de texte de l'option _HTML Layer_.
+Éditez ou créez une image et ajouter votre code HTML dans la zone de texte de l'option "_HTML Layer_".
 
 ## Data config
-Cette option vous permet également d'ajouter du contenu HTML et vous pouvez définir sa position dans la structure de votre diaporama.
+Cette option vous permet également d'ajouter du contenu HTML et vous pouvez définir sa position dans la structure HTML de votre diaporama.
 
 [Exemple 1](http://jsfiddle.net/lionel/ZgEwP/) : _Chaque paragraphe est intégré en tant que description._
 
@@ -29,10 +29,11 @@ Modifiez le modèle `ce_galerie.html5` et ajoutez `$pictures['dataConfig']` à l
 ```HTML
 echo '<a href="'.$pictures['imageSRC'].'"><img src="'.$pictures['thumbnailSRC'].'" alt="'.$pictures['alt'].'" ' . ($pictures['alt'] ? 'data-description="'.$pictures['alt'].'" ' : '') . ($pictures['title'] ? 'data-title="'.$pictures['title'].'" ' : '') . ($pictures['imageUrl'] ? 'data-link="'.$pictures['imageUrl'].'" ' : '') . ($pictures['imageFullscreenSRC'] ? ' data-big="'.$pictures['imageFullscreenSRC'].'" ' : '') . ($pictures['layer'] ? 'data-layer="'.$pictures['layer'].'" ' : '') . '/>'.$pictures['dataConfig'].'</a>' . "\n";
 ```
-Évidemment, la position de la variable dans la structure concorde avec votre instruction `$(img).next('p').html()`.
+La position de la variable dans la structure HTML doit concorder avec votre instruction en JavaScript `$(img).next('p').html()`.
 
 **Étape 3** :  
-Éditez ou créez une image et dans la zone de texte de l'option _HTML with dataConfig_, ajoutez votre code :
+* Éditez ou créez une image.
+* Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code :
 
 ```HTML
 <p>A beautiful <strong>landscape</strong></p>
