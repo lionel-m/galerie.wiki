@@ -35,7 +35,9 @@ La position de la variable dans la structure HTML doit concorder avec votre inst
 **Étape 3** :
 
 1. Éditez ou créez une image.
-2. Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code :
+2. Dans la zone de texte de l'option "_HTML with dataConfig_", ajoutez votre code HTML.
+
+Par exemple :
 
 ```HTML
 <p>A beautiful <strong>landscape</strong></p>
