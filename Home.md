@@ -9,7 +9,3 @@ Welcome to the galerie wiki !
 
 * [HTML layer and Data Config](https://github.com/lionel-m/galerie/wiki/HTML-layer-and-Data-Config)
 * [Premium themes](https://github.com/lionel-m/galerie/wiki/Premium-themes)
-
-### Deutsch :
-
-...
